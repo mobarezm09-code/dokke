@@ -1,23 +1,35 @@
 {
-  "name": "دکه",
-  "short_name": "دکه",
+  "id": "/",
+  "name": "dakke",
+  "short_name": "dakke",
+  "description": "دکه؛ بازار آبی محله تو. ثبت آگهی رایگان، چت امن، معامله حضوری.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "orientation": "portrait",
   "dir": "rtl",
   "lang": "fa",
   "background_color": "#060f22",
   "theme_color": "#060f22",
+  "categories": ["shopping", "business"],
   "icons": [
     {
       "src": "/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
