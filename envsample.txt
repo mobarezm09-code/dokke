@@ -1,0 +1,16 @@
+PORT=3000
+NODE_ENV=development
+ZARIN_MERCHANT=
+ZARIN_CALLBACK=http://localhost:3000/pay/callback
+ZARIN_SANDBOX=true
+OTP_PEPPER=dokke-dev-pepper-change-me-123456789-long-string
+SMS_API_KEY=
+SMS_TEMPLATE=dokke-otp
+# ---
+# وقتی dakke.ir و هاست خریدی فقط همین 4 خط را عوض کن و کد را دست نزن:
+# NODE_ENV=production
+# ZARIN_CALLBACK=https://dakke.ir/pay/callback
+# ZARIN_SANDBOX=false
+# ZARIN_MERCHANT=مرچنت-36-کاراکتری-زرین‌پال
+# OTP_PEPPER=یک-رشته-طولانی-تصادفی-حداقل-16-کاراکتر
+# SMS_API_KEY=کلید-کاوه‌نگار

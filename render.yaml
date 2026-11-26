@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: dakke
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/status
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OTP_PEPPER
+        generateValue: true
+      - key: ZARIN_SANDBOX
+        value: true
+      - key: ZARIN_MERCHANT
+        value: ""
+      - key: ZARIN_CALLBACK
+        value: https://dakke.onrender.com/pay/callback
+      - key: SMS_API_KEY
+        value: ""
+      - key: SMS_TEMPLATE
+        value: dokke-otp
